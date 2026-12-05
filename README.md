@@ -11,8 +11,8 @@ PranGuard reads Bangla, Banglish and English together with typing rhythm: backsp
 | | |
 | --- | --- |
 | Live demo | https://az-main.github.io/Pranguard/ |
-| Video pitch | _add the YouTube link here_ |
-| Pitch deck | _add the Google Drive PDF link here_ |
+| Video pitch | https://youtu.be/xR_5GF7rJIs?si=F4F5s531fh9PWA9q |
+| Pitch deck |https://drive.google.com/file/d/1650uGs0f2T2PpPKIwoksVDNwRTAGvEwo/view?usp=sharing |
 
 ## Round 1 status
 
