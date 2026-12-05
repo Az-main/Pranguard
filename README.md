@@ -6,7 +6,7 @@ PranGuard is a proposed opt-in Android keyboard for Bangla, Banglish and English
 
 | | |
 | --- | --- |
-| Live demo | _add the deployed link here_ |
+| Live demo | https://az-main.github.io/Pranguard/ |
 | Video pitch | _add the YouTube link here_ |
 | Pitch deck | _add the Google Drive PDF link here_ |
 
